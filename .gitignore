@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器
+.vscode/
+.idea/
+
+# WorkBuddy 项目数据（本地记忆，不入库）
+.workbuddy/
+
+# 依赖与构建产物
+node_modules/
+dist/
