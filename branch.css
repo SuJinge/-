@@ -124,6 +124,12 @@
   background-size:34px 34px;
   pointer-events:none;
 }
+.bhero-art img{
+  display:block;width:100%;height:auto;
+  aspect-ratio:16/10;object-fit:cover;
+  border-radius:14px;
+  position:relative;z-index:1;
+}
 .bhero-art svg{
   display:block;
   width:100%;
@@ -323,6 +329,9 @@
   object-fit:cover;
   object-position:center;
 }
+.photo-frame.wide img{aspect-ratio:21/9}
+.band-wrap{margin-top:44px}
+.v-col{display:flex;flex-direction:column;gap:18px}
 .photo-frame figcaption{
   padding:16px 20px 18px;
   font-size:12px;
