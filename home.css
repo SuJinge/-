@@ -567,6 +567,33 @@ section[id]{scroll-margin-top:86px}
 }
 .ln-card:hover .ln-more{transform:none;opacity:1}
 
+/* 传播计划入口条 */
+.promo-band{
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+  margin-top:26px;padding:22px 26px;
+  border:1px dashed rgba(62,138,91,.45);border-radius:var(--r);
+  background:linear-gradient(180deg,#FBF9F2,var(--cream));
+  transition:border-color .35s,transform .35s,box-shadow .35s;
+}
+.promo-band:hover{
+  border-color:var(--green-500);transform:translateY(-3px);
+  box-shadow:var(--shadow-sm);
+}
+.pb-tag{
+  font-size:11px;letter-spacing:.16em;color:var(--green-600);
+  border:1px solid rgba(62,138,91,.35);border-radius:999px;
+  padding:5px 11px;white-space:nowrap;
+}
+.pb-main{display:flex;flex-direction:column;gap:4px;flex:1;min-width:220px}
+.pb-main b{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--green-900);letter-spacing:.03em}
+.pb-list{font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+.pb-go{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12.5px;color:var(--green-700);white-space:nowrap;
+}
+.promo-band:hover .pb-go .arrow{transform:translateX(4px)}
+.pb-go .arrow{transition:transform .3s}
+
 .cr{
   margin-top:60px;padding-top:48px;
   border-top:1px solid var(--line);
@@ -578,30 +605,212 @@ section[id]{scroll-margin-top:86px}
   font-weight:600;color:var(--green-900);margin-bottom:12px;
 }
 .cr-head > p{font-size:14px;line-height:1.85;color:var(--ink-2);max-width:340px}
-.cr-ip{
-  margin-top:22px;display:flex;align-items:center;gap:12px;
-}
+.cr-ip{grid-column:1/-1;margin:0 0 4px}
 .cr-ip img{
-  width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:top center;
-  border:1px solid var(--line);flex:none;
+  width:100%;height:auto;aspect-ratio:1400/788;object-fit:cover;
+  border-radius:var(--r);border:1px solid var(--line-soft);
+  background:var(--paper);
 }
-.cr-ip span{font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.cr-ip figcaption{
+  margin-top:10px;font-size:12.5px;color:var(--ink-3);line-height:1.6;
+}
 .cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .cr-grid figure{margin:0}
 .cr-grid img{
-  width:100%;aspect-ratio:4/5;object-fit:cover;
+  width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;
   border-radius:var(--r);border:1px solid var(--line-soft);
 }
 .cr-grid figcaption{
   margin-top:10px;font-size:12.5px;color:var(--ink-3);line-height:1.6;
 }
 
+/* ---------- 周边小铺 ---------- */
+.shop{margin-top:64px;padding-top:48px;border-top:1px solid var(--line)}
+.shop-head h3{
+  font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);
+  font-weight:600;color:var(--green-900);margin-bottom:10px;
+}
+.shop-head > p{font-size:14px;line-height:1.85;color:var(--ink-2);max-width:560px}
+.shop-list{margin-top:26px;max-width:900px;border-top:1px solid var(--line-soft)}
+.shop-list li:nth-child(3) img{object-position:center 64%}
+.shop-acts .btn-line{
+  border:1px solid rgba(62,138,91,.42);color:var(--green-700);background:none;
+}
+.shop-acts .btn-line:hover{background:var(--sage-soft);border-color:var(--green-600)}
+.shop-list li{
+  display:grid;grid-template-columns:80px minmax(0,1fr) auto auto;
+  gap:22px;align-items:center;
+  padding:16px 6px;border-bottom:1px solid var(--line-soft);
+  transition:background .3s;
+}
+.shop-list li:hover{background:rgba(243,238,226,.5)}
+.shop-list figure{
+  margin:0;width:80px;height:100px;flex:none;
+  border-radius:10px;overflow:hidden;
+  border:1px solid var(--line-soft);background:var(--paper);
+}
+.shop-list img{width:100%;height:100%;object-fit:cover;display:block}
+.shop-info b{display:block;font-size:15.5px;color:var(--green-900);letter-spacing:.02em}
+.shop-info span{display:block;font-size:12.5px;line-height:1.6;color:var(--ink-3);margin-top:5px}
+.shop-price{
+  font-family:var(--serif);font-size:24px;font-weight:600;
+  color:var(--green-800);white-space:nowrap;display:flex;align-items:baseline;gap:3px;
+}
+.shop-price i{font-style:normal;font-size:.62em;vertical-align:.24em}
+.shop-price em{font-style:normal;font-family:var(--sans);font-size:11.5px;font-weight:400;color:var(--ink-3)}
+.shop-note{
+  font-size:11.5px;color:var(--green-600);white-space:nowrap;
+  border:1px solid rgba(62,138,91,.32);border-radius:999px;padding:4px 10px;
+}
+.shop-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  margin-top:26px;padding:18px 20px;
+  border:1px dashed rgba(198,143,65,.45);border-radius:12px;
+  background:rgba(243,220,176,.2);
+}
+.shop-gift b{font-size:13.5px;color:var(--green-800);letter-spacing:.02em}
+.shop-gift span{display:block;font-size:11.5px;color:var(--ink-3);margin-top:5px}
+.shop-acts{display:flex;gap:10px;flex-wrap:wrap}
+
 /* =========================================================
    06 会员：沿用 styles.css 的 .member / .plan
    ========================================================= */
 .home .member{background:radial-gradient(800px 420px at 85% 0%,rgba(76,157,180,.18),transparent 60%),var(--green-800)}
 .home .plan li{font-size:14px}
-.home .guarantee span{font-size:13px}
+.home .guarantee{grid-template-columns:repeat(3,1fr)}
+.home .guarantee b{font-size:15px}
+.home .guarantee span{font-size:12.5px;line-height:1.7}
+
+/* ---------- 会员段：订阅说明 / 对比 / 权益 ---------- */
+.mb-flow{
+  display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  gap:48px;align-items:center;margin-bottom:56px;
+}
+.mb-photo{margin:0;border-radius:var(--r-lg);overflow:hidden;background:rgba(246,242,231,.06)}
+.mb-photo img{display:block;width:100%;height:auto;aspect-ratio:1000/616;object-fit:cover}
+.mb-photo figcaption{
+  padding:12px 18px 14px;font-size:12px;line-height:1.7;
+  color:rgba(246,242,231,.62);border-top:1px solid rgba(246,242,231,.12);
+}
+.mb-kicker{
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold-soft);margin-bottom:16px;
+}
+.mb-steps{display:flex;flex-direction:column;gap:20px}
+.mb-steps li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start}
+.mb-steps em{
+  font-style:normal;font-family:ui-monospace,"SF Mono",Menlo,monospace;
+  font-size:12px;color:var(--gold);letter-spacing:.06em;padding-top:3px;
+}
+.mb-steps b{display:block;font-size:15.5px;color:#F6F2E7;letter-spacing:.03em;margin-bottom:5px}
+.mb-steps p{font-size:13.5px;line-height:1.8;color:rgba(246,242,231,.66)}
+
+/* 四档套餐：卡片更窄，内边距与字号收紧 */
+.home .plan-grid{grid-template-columns:repeat(4,1fr);gap:16px}
+.home .plan{padding:26px 22px}
+.home .plan-name{font-size:19px}
+.home .plan-for{font-size:12px;margin-bottom:16px;min-height:32px}
+.home .plan ul{flex:0 1 auto;margin-bottom:20px}
+.home .plan .btn{margin-top:auto}
+.mb-kicker-gap{margin-top:34px}
+.plan-month{font-size:11.5px;color:rgba(246,242,231,.55);margin-top:-8px;margin-bottom:14px}
+
+/* 鲜蔬 IP 家族接力 */
+.mb-chain{
+  margin:0 0 46px;padding:20px 0;
+  border-top:1px solid rgba(246,242,231,.14);
+  border-bottom:1px solid rgba(246,242,231,.14);
+}
+.mb-chain-h{font-size:11px;letter-spacing:.2em;color:var(--gold-soft);margin-bottom:16px}
+.mb-chain ul{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+.mb-chain li{padding:0 16px;border-left:1px solid rgba(246,242,231,.12)}
+.mb-chain li:first-child{padding-left:0;border-left:0}
+.mb-chain em{
+  display:block;font-style:normal;
+  font-family:ui-monospace,"SF Mono",Menlo,monospace;
+  font-size:10.5px;letter-spacing:.1em;color:var(--sage);margin-bottom:6px;
+}
+.mb-chain b{display:block;font-size:13.5px;color:#F6F2E7;letter-spacing:.02em;line-height:1.4}
+.mb-chain span{display:block;font-size:11.5px;color:rgba(246,242,231,.55);margin-top:5px;line-height:1.5}
+
+.mb-trial{
+  margin-top:10px;padding:12px 16px;
+  border:1px dashed rgba(223,168,90,.4);border-radius:10px;
+  font-size:12.5px;line-height:1.75;color:rgba(246,242,231,.72);
+  background:rgba(223,168,90,.06);
+}
+
+.plan-price{
+  font-family:var(--serif);font-size:34px;line-height:1;font-weight:600;
+  color:var(--gold-soft);margin:14px 0 16px;display:flex;align-items:baseline;gap:6px;
+}
+.plan-price i{font-style:normal;font-family:var(--sans);font-size:.5em;font-weight:600;vertical-align:.22em}
+.plan-price em{
+  font-style:normal;font-family:var(--sans);
+  font-size:11.5px;font-weight:400;letter-spacing:.04em;
+  color:rgba(246,242,231,.55);
+}
+.mb-price-note{font-size:11.5px;line-height:1.7;color:rgba(246,242,231,.5);margin-top:18px}
+
+.mb-compare{margin-top:56px;padding-top:44px;border-top:1px solid rgba(246,242,231,.14)}
+.cmp{border-top:1px solid rgba(246,242,231,.16)}
+.cmp-row{
+  display:grid;grid-template-columns:110px 1fr 1fr;gap:18px;
+  padding:14px 0;border-bottom:1px solid rgba(246,242,231,.1);
+  font-size:13.5px;line-height:1.7;color:rgba(246,242,231,.72);
+}
+.cmp-row > span:first-child{color:rgba(246,242,231,.5);font-size:12.5px;letter-spacing:.06em}
+.cmp-row > span:last-child{color:#F3E7CF}
+.cmp-head{padding-top:0;border-bottom-color:rgba(246,242,231,.22)}
+.cmp-head > span{font-size:12px;letter-spacing:.14em;color:rgba(246,242,231,.6)}
+.cmp-head > span:last-child{color:var(--gold)}
+
+.mb-perks{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
+  gap:48px;align-items:center;margin-top:56px;
+}
+.mb-perk-txt h3{
+  font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);
+  color:#F6F2E7;font-weight:600;margin-bottom:20px;
+}
+.mb-perk-list{display:flex;flex-direction:column;gap:16px}
+.mb-perk-list li{padding-left:16px;position:relative}
+.mb-perk-list li::before{
+  content:"";position:absolute;left:0;top:8px;width:6px;height:6px;
+  border-radius:50%;background:var(--gold);
+}
+.mb-perk-list b{font-size:14.5px;color:#F6F2E7;letter-spacing:.03em}
+.mb-perk-list p{font-size:13px;line-height:1.75;color:rgba(246,242,231,.62);margin-top:4px}
+
+.mb-faq{margin-top:56px;padding-top:44px;border-top:1px solid rgba(246,242,231,.14)}
+.faq details{border-bottom:1px solid rgba(246,242,231,.12)}
+.faq summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:16px 0;font-size:14.5px;color:#F6F2E7;letter-spacing:.02em;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:18px;color:var(--gold);line-height:1;
+  transition:transform .3s;
+}
+.faq details[open] summary::after{content:"–"}
+.faq p{
+  padding:0 0 18px;max-width:720px;
+  font-size:13.5px;line-height:1.85;color:rgba(246,242,231,.64);
+}
+
+.mb-cta{
+  margin-top:48px;padding-top:32px;
+  border-top:1px solid rgba(246,242,231,.14);
+  display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+}
+.mb-cta b{
+  display:block;font-family:var(--serif);font-size:22px;
+  color:#F6F2E7;font-weight:600;letter-spacing:.03em;
+}
+.mb-cta p{font-size:13px;line-height:1.7;color:rgba(246,242,231,.6);margin-top:8px;max-width:520px}
+.mb-cta-acts{display:flex;gap:12px;flex-wrap:wrap}
 
 /* =========================================================
    07 下单
@@ -712,7 +921,34 @@ section[id]{scroll-margin-top:86px}
   .tr-grid{grid-template-columns:1fr}
   .tr-list li{grid-template-columns:96px 1fr}
   .ln-grid{grid-template-columns:repeat(2,1fr);gap:14px}
-  .cr{grid-template-columns:1fr;gap:28px;margin-top:44px;padding-top:36px}
+  /* 传播计划入口条 */
+.promo-band{
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+  margin-top:26px;padding:22px 26px;
+  border:1px dashed rgba(62,138,91,.45);border-radius:var(--r);
+  background:linear-gradient(180deg,#FBF9F2,var(--cream));
+  transition:border-color .35s,transform .35s,box-shadow .35s;
+}
+.promo-band:hover{
+  border-color:var(--green-500);transform:translateY(-3px);
+  box-shadow:var(--shadow-sm);
+}
+.pb-tag{
+  font-size:11px;letter-spacing:.16em;color:var(--green-600);
+  border:1px solid rgba(62,138,91,.35);border-radius:999px;
+  padding:5px 11px;white-space:nowrap;
+}
+.pb-main{display:flex;flex-direction:column;gap:4px;flex:1;min-width:220px}
+.pb-main b{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--green-900);letter-spacing:.03em}
+.pb-list{font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+.pb-go{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12.5px;color:var(--green-700);white-space:nowrap;
+}
+.promo-band:hover .pb-go .arrow{transform:translateX(4px)}
+.pb-go .arrow{transition:transform .3s}
+
+.cr{grid-template-columns:1fr;gap:28px;margin-top:44px;padding-top:36px}
   .cr-head > p{max-width:none}
   .by-grid{grid-template-columns:1fr}
   .ch-brand{flex-direction:column;gap:14px}
@@ -760,6 +996,8 @@ section[id]{scroll-margin-top:86px}
   .tr-input{flex-direction:column}
   .tr-input .btn{width:100%}
   .ln-grid{grid-template-columns:1fr;gap:10px}
+  .promo-band{gap:12px;padding:18px 18px}
+  .pb-main b{font-size:16px}
   .ln-card{flex-direction:row;align-items:stretch}
   .ln-img{width:38%;flex:none;aspect-ratio:auto}
   .ln-body{padding:13px 15px 14px;gap:3px}
@@ -769,8 +1007,44 @@ section[id]{scroll-margin-top:86px}
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   }
   .ln-more{display:none}
-  .cr-grid{grid-template-columns:1fr 1fr;gap:10px}
-  .cr-grid figure:last-child{display:none}
+  .home .plan-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .mb-chain ul{grid-template-columns:repeat(3,1fr);row-gap:18px}
+  .mb-chain li:nth-child(4){padding-left:0;border-left:0}
+  .mb-flow,.mb-perks{grid-template-columns:1fr;gap:26px}
+  .mb-flow{margin-bottom:44px}
+  .home .plan-grid{grid-template-columns:1fr}
+  .mb-chain ul{grid-template-columns:repeat(2,1fr)}
+  .mb-chain li:nth-child(odd){padding-left:0;border-left:0}
+  .mb-chain li:nth-child(4){padding-left:16px;border-left:1px solid rgba(246,242,231,.12)}
+  .cmp-head{display:none}
+  .cmp-row{
+    grid-template-columns:1fr;gap:5px;padding:14px 0;font-size:13px;
+  }
+  .cmp-row > span:first-child{
+    font-size:10.5px;letter-spacing:.14em;color:rgba(246,242,231,.45);
+  }
+  .cmp-row > span:nth-child(2)::before{content:"单次　";color:rgba(246,242,231,.42)}
+  .cmp-row > span:nth-child(3)::before{content:"周鲜包　";color:var(--gold)}
+  .mb-compare,.mb-perks,.mb-faq{padding-top:34px}
+  .mb-cta{flex-direction:column;align-items:flex-start;gap:18px}
+  .mb-cta-acts{width:100%}
+  .shop-list li{
+    grid-template-columns:60px minmax(0,1fr) auto;
+    gap:12px 14px;padding:14px 2px;
+  }
+  .shop-list figure{width:60px;height:76px;grid-row:1/3}
+  .shop-note{grid-column:2/4;justify-self:start}
+  .shop-price{font-size:20px}
+  .shop-foot{flex-direction:column;align-items:flex-start;gap:14px}
+  .shop-acts{width:100%}
+  .cr-grid{
+    display:flex;gap:10px;overflow-x:auto;
+    margin:0 -18px;padding:0 18px 6px;
+    scroll-snap-type:x mandatory;scrollbar-width:none;
+  }
+  .cr-grid::-webkit-scrollbar{display:none}
+  .cr-grid figure{flex:0 0 62%;scroll-snap-align:start}
+  .cr-ip img{aspect-ratio:auto;height:auto}
   .by-card{padding:20px 18px}
   .by-qr{flex-direction:column;text-align:center;gap:12px}
   .by-field{grid-template-columns:1fr}

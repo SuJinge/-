@@ -215,6 +215,29 @@
   font-weight:600;
   color:var(--green-900);
 }
+.bsec-lead{
+  margin-top:16px;
+  font-size:14.5px;line-height:1.88;color:var(--ink-2);
+  max-width:540px;
+}
+.bsec-grid.flip{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+.bsec-grid.flip > figure{order:-1}
+
+/* 四个动作的接力图 */
+.how-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
+.flow-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:6px}
+.flow-strip .fs-i{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:12.5px;color:var(--green-800);
+  border:1px solid var(--line);border-radius:999px;
+  padding:8px 14px;background:var(--cream);
+}
+.flow-strip .fs-i em{
+  font-style:normal;font-family:ui-monospace,"SF Mono",Menlo,monospace;
+  font-size:10.5px;letter-spacing:.08em;color:var(--sage);
+}
+.flow-strip .fs-a{color:var(--sage);font-size:12px}
+
 .bsec-body p{
   font-size:15.5px;
   line-height:1.95;
@@ -628,9 +651,12 @@
     gap:16px;
   }
   .stat-row li:last-child{border-bottom:0}
-  .stat-row b{font-size:24px}
+  .stat-row b{font-size:24px;flex:none;white-space:nowrap}
+  .stat-row span{flex:1 1 0;min-width:0}
   .stat-row span{margin-top:0;text-align:right}
   .bsec-grid,.spec-wrap,.verify-grid{grid-template-columns:1fr;gap:34px}
+  .how-grid{grid-template-columns:1fr;gap:26px}
+  .flow-strip{padding-bottom:0}
   .verify-grid .photo-frame{order:-1}
   .steps{grid-template-columns:repeat(2,1fr);row-gap:32px}
   .steps li{padding-right:18px}
