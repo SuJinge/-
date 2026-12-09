@@ -348,11 +348,14 @@
 }
 .photo-frame img{
   width:100%;
+  height:auto;
   aspect-ratio:4/3;
   object-fit:cover;
   object-position:center;
 }
 .photo-frame.wide img{aspect-ratio:21/9}
+.photo-frame.tall img{aspect-ratio:3/4}
+.photo-frame.pano img{aspect-ratio:16/10}
 .band-wrap{margin-top:44px}
 .v-col{display:flex;flex-direction:column;gap:18px}
 .photo-frame figcaption{

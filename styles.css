@@ -178,10 +178,10 @@ h2{
 }
 .brand{display:flex;align-items:center;gap:12px}
 .brand-mark{
-  width:46px;height:46px;
+  width:48px;height:48px;
   object-fit:contain;
-  border-radius:50%;
-  background:#fff;
+  border-radius:12px;
+  background:#F7F4EF;
   padding:4px;
   box-shadow:0 4px 14px rgba(0,0,0,.14);
 }
@@ -1298,9 +1298,9 @@ h2{
 .footer-brand img{
   width:54px;height:54px;
   object-fit:contain;
-  background:#fff;
-  border-radius:50%;
-  padding:5px;
+  background:#F7F4EF;
+  border-radius:13px;
+  padding:6px;
   margin-bottom:18px;
 }
 .footer-slogan{
